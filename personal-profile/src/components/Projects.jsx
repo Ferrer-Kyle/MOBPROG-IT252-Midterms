@@ -29,17 +29,17 @@ export default function Projects() {
     <div className="projects-page">
 
       <div className="navbar">
-        <img src="/deregene.png" alt="proj-pic1" className="nav-image1"/>
+        <img src="/deregene.png" className="nav-image1"/>
 
         <Link to="/">Home</Link>
         <Link to="/Gallery">Gallery</Link>
-        <Link to="/Info">Contact Info
-        </Link>
+        <Link to="/Feedback">Feedback</Link>
 
         <img src="/khuu.png" alt="proj-pic2" className="nav-image2"/>
       </div>
 
       <h1 className="projects-title">Projects</h1>
+      <p className="projects-subtitle">I wish... that I also had the powers of the Qam. Either that, or that I could be a little better at archery...</p>
 
       <div className="projects-grid">
         {projects.map((project, index) => (

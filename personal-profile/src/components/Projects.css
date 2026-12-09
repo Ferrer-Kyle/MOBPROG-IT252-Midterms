@@ -12,6 +12,14 @@
   margin-top: 50px;
 }
 
+.projects-subtitle {
+  text-align: center;
+  color: #92A4B0;
+  font-size: 1.1rem;
+  margin-top: -50px;
+  margin-bottom: 35px;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -67,6 +75,109 @@
   color: #92A4B0;
 }
 
+/* Tumblr-style About Me post */
+
+.about-post {
+  margin: 40px 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+/* Post Header */
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.post-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.post-user h3 {
+  margin: 0;
+  color: #C4454C;
+  font-size: 1rem;
+}
+
+.post-user span {
+  font-size: 0.8rem;
+  color: #92A4B0;
+}
+
+/* Post Content */
+
+.post-content {
+  padding: 20px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.post-content h2 {
+  color: #CB7A77;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.post-content h2:first-child {
+  margin-top: 0;
+}
+
+.post-content p {
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+.post-content ul {
+  padding-left: 25px;
+  margin-bottom: 15px;
+}
+
+.post-content li {
+  margin-bottom: 5px;
+}
+
+/* Post Footer */
+
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-top: 1px solid #eee;
+  color: #92A4B0;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .about-post {
+    margin: 30px 10px;
+  }
+
+  .post-content {
+    padding: 15px;
+  }
+
+  .post-content h2 {
+    font-size: 1rem;
+  }
+
+  .post-footer {
+    font-size: 0.7rem;
+    gap: 10px;
+  }
+}
+
 .navbar {
   display: flex;
   justify-content: center;
@@ -105,7 +216,7 @@
 .nav-image1 {
   width: 500px;
   height: 125px;
-  object-position: center top;
+  object-position: center -110px;
   object-fit: cover;
 }
 
@@ -127,10 +238,31 @@
     box-sizing: border-box;
   }
 
+  .nav-image1 {
+  width: 500px;
+  height: 125px;
+  object-position: center -20px;
+  object-fit: cover;
+}
+
+.nav-image2 {
+  width: 500px;
+  height: 125px;
+  object-position: center -20px;
+  object-fit: cover;
+}
   .navbar a {
     width: 80px;
     height: 65px;
     flex-shrink: 0;
     font-size: 14px;
   }
+
+.projects-subtitle {
+  font-size: 0.95rem;
+  padding: 0 10px;
+  margin-top: -50px;
+  margin-bottom: 30px;
+}
+
 }

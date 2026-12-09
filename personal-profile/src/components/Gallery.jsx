@@ -42,32 +42,27 @@ export default function Gallery() {
     <div className="gallery-page">
 
       <div className="navbar">
-        <img src="/deregene.png" alt="proj-pic1" className="nav-image1"/>
+        <img src="/deregene.png" className="nav-image1"/>
 
         <Link to="/">Home</Link>
         <Link to="/projects">Projects</Link>
+        <Link to="/Feedback">Feedback</Link>
 
-        <img src="/khuu.png" alt="proj-pic2" className="nav-image2"/>
+        <img src="/khuu.png" className="nav-image2"/>
       </div>
 
       <h1 className="gallery-title">Gallery</h1>
+      <p className="gallery-subtitle">There's that star in the norther sky that doesn't move, right? Well, there's a massive hole under that star!</p>
+    
 
       <div className="gallery-grid">
         {images.map((image) => (
-          <div
-            key={image.id}
-            className="gallery-card"
-            onClick={() =>
-              setSelected(
-                selected === image.id ? null : image.id
-              )
-            }
-          >
-            <img
-              src={image.src}
-              alt=""
-              className="gallery-image"
-            />
+          <div key={image.id} className="gallery-card" onClick={() => setSelected(
+            selected === image.id ? null : image.id
+          )
+        }>
+
+          <img src={image.src} className="gallery-image"/>
 
             {selected === image.id && (
               <div className="gallery-description">
@@ -77,7 +72,6 @@ export default function Gallery() {
           </div>
         ))}
       </div>
-
     </div>
   );
 }

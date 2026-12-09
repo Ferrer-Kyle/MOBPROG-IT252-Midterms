@@ -12,6 +12,14 @@
   color: #C4454C;
 }
 
+.gallery-subtitle {
+  text-align: center;
+  color: #92A4B0;
+  font-size: 1.1rem;
+  margin-top: -50px;
+  margin-bottom: 35px;
+}
+
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -48,9 +56,8 @@
 
   border: 1px solid #ddd;
   border-radius: 10px;
-
+  color: #CB7A77;
   text-align: center;
-  background: #fafafa;
 }
 
 @media (max-width: 768px) {
@@ -114,7 +121,6 @@
   object-fit: cover;
 }
 
-/* MOBILE RESPONSIVE */
 @media (max-width: 768px) {
   .navbar {
     display: flex;
@@ -145,4 +151,11 @@
     flex-shrink: 0;
     font-size: 14px;
   }
+
+.gallery-subtitle {
+  font-size: 0.95rem;
+  padding: 0 10px;
+  margin-top: -50px;
+  margin-bottom: 30px;
+}
 }
