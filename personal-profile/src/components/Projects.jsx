@@ -5,19 +5,19 @@ export default function Projects() {
   const projects = [
     {
       name: "Memorialis: Note Taking Website",
-      description: "For USERDES. An application that lets users take notes."
+      description: "For USERDES. An application that lets users take and sort notes."
     },
     {
       name: "Jdgr-Blog Website",
       description: "For WEBPROG. A blog detailing my interests and hobbies."
     },
     {
-      name: "The Long Road: A Text-Based Choose-Your-Own-Adventure Game",
+      name: "The Long Road: A Choose-Your-Own-Adventure Text Game",
       description: "For INPROLA. An interactive text-based game that features an interactive story with multiple endings and an inventory system."
     },
     {
-      name: "ForHire: A Job Application for ",
-      description: "For DASTRUC."
+      name: "ForHire: A Job Application for Minorities",
+      description: "For DASTRUC An application that lets the marginalized people find jobs with no discrimination."
     },
     {
         name: "Christmas Parol",
@@ -32,7 +32,7 @@ export default function Projects() {
         <img src="/deregene.png" alt="proj-pic1" className="nav-image1"/>
 
         <Link to="/">Home</Link>
-        <Link to="/projects">Gallery</Link>
+        <Link to="/Gallery">Gallery</Link>
 
         <img src="/khuu.png" alt="proj-pic2" className="nav-image2"/>
       </div>

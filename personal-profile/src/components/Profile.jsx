@@ -12,7 +12,7 @@ export default function Profile() {
 
         {/* Avatar */}
         <div className="avatar-container">
-          <img src="/khulan.jpg" alt="pfp" className="avatar"/>
+          <img src="/khulan.png" alt="pfp" className="avatar"/>
         </div>
 
     <div className="profile-info">
@@ -22,9 +22,9 @@ export default function Profile() {
     </div>
 
       <div className="button-grid">
-        <Link to="/projects" className="project-box">Projects</Link>
+        <Link to="/Projects" className="project-box">Projects</Link>
         
-        <Link to="/projects" className="project-box">Gallery</Link>
+        <Link to="/Gallery" className="project-box">Gallery</Link>
 
         <Link to="/projects" className="project-box">Contact Info</Link>
       </div>
