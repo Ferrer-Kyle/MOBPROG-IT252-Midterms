@@ -29,9 +29,12 @@ export default function Projects() {
     <div className="projects-page">
 
       <div className="navbar">
+        <img src="/deregene.png" alt="proj-pic1" className="nav-image1"/>
 
         <Link to="/">Home</Link>
         <Link to="/projects">Gallery</Link>
+
+        <img src="/khuu.png" alt="proj-pic2" className="nav-image2"/>
       </div>
 
       <h1 className="projects-title">Projects</h1>
