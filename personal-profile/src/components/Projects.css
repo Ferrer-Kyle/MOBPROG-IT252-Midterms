@@ -105,7 +105,7 @@
 .nav-image1 {
   width: 500px;
   height: 125px;
-  object-position: center -110;
+  object-position: center top;
   object-fit: cover;
 }
 
@@ -116,7 +116,6 @@
   object-fit: cover;
 }
 
-/* MOBILE RESPONSIVE */
 @media (max-width: 768px) {
   .navbar {
     display: flex;
@@ -128,19 +127,6 @@
     box-sizing: border-box;
   }
 
-  .nav-image1 {
-  width: 500px;
-  height: 125px;
-  object-position: center -20px;
-  object-fit: cover;
-}
-
-.nav-image2 {
-  width: 500px;
-  height: 125px;
-  object-position: center -20px;
-  object-fit: cover;
-}
   .navbar a {
     width: 80px;
     height: 65px;
