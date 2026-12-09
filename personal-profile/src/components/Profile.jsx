@@ -1,4 +1,3 @@
-
 import "./Profile.css";
 import { Link } from "react-router-dom";
 import { useState } from "react";
@@ -17,15 +16,11 @@ export default function Profile() {
       <div className="profile-container">
 
         <div className="banner">
-          <img
-            src="https://media1.tenor.com/m/VAUucyt8qMQAAAAC/jaadugar-jaadugar-sitara.gif"
-            alt="banner"
-            className="banner-image"
-          />
+          <img src="https://media1.tenor.com/m/VAUucyt8qMQAAAAC/jaadugar-jaadugar-sitara.gif" className="banner-image"/>
         </div>
 
         <div className="avatar-container">
-          <img src="/khulan.png" alt="pfp" className="avatar" />
+          <img src="/khulan.png" alt="pfp" className="avatar"/>
         </div>
 
         <div className="profile-info">
@@ -51,7 +46,7 @@ export default function Profile() {
         <div className="about-post">
 
           <div className="post-header">
-            <img src="/khulan.png" alt="Profile" className="post-avatar" />
+            <img src="/khulan.png" alt="Profile" className="post-avatar"/>
 
             <div className="post-user">
               <h3>Ferrer-Kyle</h3>
@@ -115,8 +110,6 @@ export default function Profile() {
 
         </div>
 
-        {/* Favorite Websites */}
-
         <div className="website-section">
           <h2>Tools Used</h2>
 
@@ -125,8 +118,7 @@ export default function Profile() {
               <button key={site.name} className="website-button" onClick={() => setActiveLink(
                 activeLink === site.name ? "" : site.name
               )
-            }>
-                {site.name}
+            }>{site.name}
               </button>
             ))}
           </div>
@@ -136,19 +128,14 @@ export default function Profile() {
               <div className="website-link" key={site.name}>
                 <span>{site.name}: </span>
 
-                <a
-                  href={site.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {site.url}
+                <a href={site.url} target="_blank" rel="noopener noreferrer"
+                >{site.url}
                 </a>
               </div>
             )
           ))}
 
         </div>
-
       </div>
     </div>
   );
