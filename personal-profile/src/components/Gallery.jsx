@@ -8,33 +8,33 @@ export default function Gallery() {
   const images = [
     {
       id: 1,
-      src: "/deregene.png",
-      description: "My first artwork."
+      src: "/pangit.jpg",
+      description: "My siblings, whom I'm proud of."
     },
     {
       id: 2,
-      src: "/deregene.png",
-      description: "A study of colors and lighting."
+      src: "/toru.jpg",
+      description: "My family's 2nd dog, Toru."
     },
     {
       id: 3,
-      src: "/deregene.png",
-      description: "Character design practice."
+      src: "/fam.jpg",
+      description: "My family, whom I love."
     },
     {
       id: 4,
-      src: "/deregene.png",
-      description: "Background illustration."
+      src: "/goats.jpg",
+      description: "My Zen and Jayciel, whom I cherish the most."
     },
     {
       id: 5,
-      src: "/deregene.png",
-      description: "Sketch page."
+      src: "/star.jpg",
+      description: "My friends, whom I all adore and admire."
     },
     {
       id: 6,
-      src: "/deregene.png",
-      description: "Finished commission."
+      src: "/bros.jpg",
+      description: "My friends, whom I'm thankful for."
     }
   ];
 
@@ -42,20 +42,12 @@ export default function Gallery() {
     <div className="gallery-page">
 
       <div className="navbar">
-        <img
-          src="/deregene.png"
-          alt=""
-          className="nav-image1"
-        />
+        <img src="/deregene.png" alt="proj-pic1" className="nav-image1"/>
 
         <Link to="/">Home</Link>
         <Link to="/projects">Projects</Link>
 
-        <img
-          src="/khuu.png"
-          alt=""
-          className="nav-image2"
-        />
+        <img src="/khuu.png" alt="proj-pic2" className="nav-image2"/>
       </div>
 
       <h1 className="gallery-title">Gallery</h1>
