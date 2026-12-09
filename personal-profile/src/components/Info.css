@@ -1,0 +1,58 @@
+.info-page {
+  min-height: 100vh;
+  padding: 2rem;
+  background: white;
+}
+
+.info-title {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  color: black;
+  font-size: 3rem;
+}
+
+/* Tumblr-style post */
+
+.tumblr-post {
+  max-width: 800px;
+  margin: 0 auto;
+
+  background: white;
+
+  border: 2px solid black;
+  border-radius: 16px;
+
+  padding: 2rem;
+}
+
+.post-header {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.post-header h2 {
+  color: #C4454C;
+  margin-bottom: 5px;
+}
+
+.post-header p {
+  color: #92A4B0;
+  font-size: 0.9rem;
+}
+
+.post-content {
+  line-height: 1.8;
+  color: #444;
+}
+
+.post-content p {
+  margin-bottom: 20px;
+}
+
+.post-tags {
+  margin-top: 20px;
+  color: #CB7A77;
+  font-weight: bold;
+}

@@ -33,6 +33,8 @@ export default function Projects() {
 
         <Link to="/">Home</Link>
         <Link to="/Gallery">Gallery</Link>
+        <Link to="/Info">Contact Info
+        </Link>
 
         <img src="/khuu.png" alt="proj-pic2" className="nav-image2"/>
       </div>

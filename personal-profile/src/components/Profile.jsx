@@ -26,7 +26,7 @@ export default function Profile() {
         
         <Link to="/Gallery" className="project-box">Gallery</Link>
 
-        <Link to="/projects" className="project-box">Contact Info</Link>
+        <Link to="/Info" className="project-box">Contact Info</Link>
       </div>
 </div>
 
