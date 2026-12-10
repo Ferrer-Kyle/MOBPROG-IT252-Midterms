@@ -52,7 +52,7 @@ export default function Gallery() {
       </div>
 
       <h1 className="gallery-title">Gallery</h1>
-      <p className="gallery-subtitle">There's that star in the northern sky that doesn't move, right? Well, there's a massive hole under that star!</p>
+      <p className="gallery-subtitle">There's that star in the norther sky that doesn't move, right? Well, there's a massive hole under that star!</p>
     
 
       <div className="gallery-grid">
